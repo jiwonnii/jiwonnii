@@ -21,14 +21,14 @@ Django로 보드와 보상 API를 개발하고 거점 점령전의 트랙별 채
 
 보드 조회에 불필요한 잠금을 줄이고 쿼리를 통합했습니다. 로컬에서 진행한 [동시 요청 1,000건 부하 테스트](https://github.com/MSG-CTF/msg-backend/pull/94)에서 보드 조회 응답 시간(p95)을 **19.0초에서 8.1초로 줄였습니다.**
 
-**[산책하개](https://github.com/jiwonnii/dakgangjeong)**  
+**[산책하개](https://jiwonnii.github.io/cases/walk.html)**  
 반려견 산책 코스를 추천하는 서비스입니다. 대기질 API가 응답하지 않아도 날씨와 반려견 정보로 산책 시간을 계산하도록 TypeScript 코드를 수정했습니다.
 
-**[Sync.day](https://jiwonnii.github.io/#sync)**  
+**[Sync.day](https://jiwonnii.github.io/cases/sync.html)**  
 명지대 두 캠퍼스의 학생들이 일상 사진으로 대화 상대를 찾는 서비스입니다. 사진에서 두 사람의 공통점을 찾아 한 문장으로 설명하는 기능을 만들었습니다.
 
 ### 보안 활동
 
-**[MJSEC](https://jiwonnii.github.io/#mentor)**　학습부장으로 신입 부원의 웹 보안 기초 수업을 맡았습니다.
+**[MJSEC](https://jiwonnii.github.io/cases/mentor.html)**　학습부장으로 신입 부원의 웹 보안 기초 수업을 맡았습니다.
 
-**[HSPACEMall](https://jiwonnii.github.io/#hspace)**　모의 쇼핑몰에서 주문 조회 권한을 점검하고 개인 분석서와 팀 보고서를 작성했습니다.
+**[HSPACEMall](https://jiwonnii.github.io/cases/hspace.html)**　모의 쇼핑몰에서 주문 조회 권한을 점검하고 개인 분석서와 팀 보고서를 작성했습니다.
