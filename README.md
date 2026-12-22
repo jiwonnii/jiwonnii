@@ -31,4 +31,4 @@ Django로 보드와 보상 API를 개발하고 거점 점령전의 트랙별 채
 
 **[MJSEC](https://jiwonnii.github.io/cases/mentor.html)**　학습부장으로 신입 부원의 웹 보안 기초 수업을 맡았습니다.
 
-**[HSPACEMall](https://jiwonnii.github.io/cases/hspace.html)**　모의 쇼핑몰에서 주문 조회 권한을 점검하고 개인 분석서와 팀 보고서를 작성했습니다.
+**[HSPACEMall](https://jiwonnii.github.io/cases/hspace.html)**　모의 쇼핑몰에서 주문별 응답을 비교해 조회 권한을 점검했습니다. 10팀은 웹과 내부 서버에서 취약점 10건을 확인하고, 심각 등급 5건 중 3건을 우선 조치 대상으로 정했습니다. [팀 결과 요약 (PDF)](https://jiwonnii.github.io/assets/hspacemall-team-summary.pdf)
